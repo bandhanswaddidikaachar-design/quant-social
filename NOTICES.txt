@@ -1,0 +1,17 @@
+THIRD-PARTY SOFTWARE NOTICES AND INFORMATION — quant-social
+================================================================
+This repository adheres strictly to QuantOS Permissive License Policy.
+All upstream open-source copyrights and licenses are preserved below:
+
+- bluesky-social/atproto (MIT OR Apache-2.0) [integration: soft-fork]
+- bluesky-social/social-app (MIT) [integration: hard-ui-fork]
+- penpenpng/skylight (MIT) [integration: pinned-crate]
+- bluenviron/mediamtx (MIT) [integration: sidecar]
+- ossrs/srs (MIT) [integration: sidecar]
+- owncast/owncast (MIT) [integration: sidecar]
+- livepeer/go-livepeer (MIT) [integration: sidecar]
+- heroiclabs/nakama (Apache-2.0) [integration: soft-fork]
+- colyseus/colyseus (MIT) [integration: pinned-crate]
+- prebid/prebid-server (Apache-2.0) [integration: sidecar]
+- seanZhang414/openadserver (Apache-2.0) [integration: soft-fork]
+- apache/superset (Apache-2.0) [integration: sidecar]

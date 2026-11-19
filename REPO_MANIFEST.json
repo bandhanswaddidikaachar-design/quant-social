@@ -1,0 +1,93 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "quant-social",
+  "wave": "W3",
+  "role": "Social, Media, Gaming & Ads Flywheel (ATProto PDS + QuantWave [X] + QuantGram [IG/Reels] + QuanTube [YouTube/Live] + QuantMax [WePlay] + QuantAds)",
+  "domains": [
+    "wave.quantrinity.in",
+    "gram.quantrinity.in",
+    "tube.quantrinity.in",
+    "max.quantrinity.in",
+    "ads.quantrinity.in"
+  ],
+  "ports": {
+    "pds": 4270,
+    "wave": 3008,
+    "gram": 3009,
+    "tube": 3010,
+    "max": 3011,
+    "ads": 3012
+  },
+  "databases": [
+    "quant_pds",
+    "quant_wave",
+    "quant_gram",
+    "quant_tube",
+    "quant_max",
+    "quant_ads"
+  ],
+  "natsPrefix": "quant.social",
+  "mcpEndpoint": "/mcp",
+  "upstreams": [
+    {
+      "repo": "bluesky-social/atproto",
+      "license": "MIT OR Apache-2.0",
+      "pattern": "soft-fork"
+    },
+    {
+      "repo": "bluesky-social/social-app",
+      "license": "MIT",
+      "pattern": "hard-ui-fork"
+    },
+    {
+      "repo": "penpenpng/skylight",
+      "license": "MIT",
+      "pattern": "pinned-crate"
+    },
+    {
+      "repo": "bluenviron/mediamtx",
+      "license": "MIT",
+      "pattern": "sidecar"
+    },
+    {
+      "repo": "ossrs/srs",
+      "license": "MIT",
+      "pattern": "sidecar"
+    },
+    {
+      "repo": "owncast/owncast",
+      "license": "MIT",
+      "pattern": "sidecar"
+    },
+    {
+      "repo": "livepeer/go-livepeer",
+      "license": "MIT",
+      "pattern": "sidecar"
+    },
+    {
+      "repo": "heroiclabs/nakama",
+      "license": "Apache-2.0",
+      "pattern": "soft-fork"
+    },
+    {
+      "repo": "colyseus/colyseus",
+      "license": "MIT",
+      "pattern": "pinned-crate"
+    },
+    {
+      "repo": "prebid/prebid-server",
+      "license": "Apache-2.0",
+      "pattern": "sidecar"
+    },
+    {
+      "repo": "seanZhang414/openadserver",
+      "license": "Apache-2.0",
+      "pattern": "soft-fork"
+    },
+    {
+      "repo": "apache/superset",
+      "license": "Apache-2.0",
+      "pattern": "sidecar"
+    }
+  ]
+}
