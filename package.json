@@ -1,0 +1,23 @@
+{
+  "name": "@quant-os/quant-social",
+  "version": "0.1.0",
+  "description": "QuantSocial Full Growth & Monetization Flywheel (Shared ATProto Graph for QuantWave & QuantGram, QuanTube HLS/Live, QuantMax Voice Party Gaming, QuantAds OpenRTB Exchange & Quanty MCP)",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "main": "./dist/src/index.js",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "test": "vitest run",
+    "start": "node dist/src/server.js"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.19",
+    "typescript": "5.9.3",
+    "vitest": "4.1.11"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
