@@ -35,6 +35,7 @@ import {
   type CreateCampaignInput,
   type SettleAuctionInput,
 } from './quantads-exchange.js';
+import { renderQuantSocialHtml } from './quant-social-ui.js';
 
 export class QuantSocialServerError extends Error {
   readonly code: string;
@@ -342,6 +343,19 @@ export function createQuantSocialServer(deps: QuantSocialServerDeps = {}): Quant
       const method = (req.method ?? 'GET').toUpperCase();
       const urlObj = new URL(req.url ?? '/', `http://${req.headers.host ?? '127.0.0.1'}`);
       const pathname = urlObj.pathname;
+
+      // GET / — Standalone QuantSocial Flywheel Luxury Obsidian Web UI
+      if ((method === 'GET' || method === 'HEAD') && (pathname === '/' || pathname === '')) {
+        const html = renderQuantSocialHtml();
+        res.writeHead(200, {
+          'content-type': 'text/html; charset=utf-8',
+          'cache-control': 'no-store',
+          'x-powered-by': 'QuantSocial/3.0',
+        });
+        if (method === 'HEAD') res.end();
+        else { res.write(html); res.end(); }
+        return;
+      }
 
       // GET /health
       if (method === 'GET' && pathname === '/health') {
